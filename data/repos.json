@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:03:09.627Z",
+ "generatedAt": "2026-12-07T21:03:18.138Z",
  "repos": [
   {
    "name": "100yearCamera",
@@ -319,7 +319,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-04T15:01:55Z",
+   "pushed": "2026-12-07T12:43:05Z",
    "created": "2026-09-15T09:52:26Z"
   },
   {
@@ -467,6 +467,21 @@
    "archived": false,
    "pushed": "2026-04-28T09:16:20Z",
    "created": "2026-04-16T09:25:54Z"
+  },
+  {
+   "name": "emergent-structure",
+   "description": "Learning the structure itself: identical undifferentiated blocks with learnable connections (L4 / T4 experiments)",
+   "url": "https://github.com/airpocket-soundman/emergent-structure",
+   "homepage": "",
+   "pages": "https://airpocket-soundman.github.io/emergent-structure/",
+   "protopedia": [],
+   "language": "HTML",
+   "topics": [],
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushed": "2026-12-07T02:56:50Z",
+   "created": "2026-12-07T02:18:22Z"
   },
   {
    "name": "everyday-inquiry",
