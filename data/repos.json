@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T21:03:52.274Z",
+ "generatedAt": "2026-12-14T21:04:05.666Z",
  "repos": [
   {
    "name": "100yearCamera",
@@ -319,7 +319,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-13T14:30:04Z",
+   "pushed": "2026-12-14T17:24:03Z",
    "created": "2026-09-15T09:52:26Z"
   },
   {
@@ -480,7 +480,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-11T06:13:33Z",
+   "pushed": "2026-12-14T05:45:02Z",
    "created": "2026-12-07T02:18:22Z"
   },
   {
@@ -1206,6 +1206,21 @@
    "created": "2023-07-04T06:32:21Z"
   },
   {
+   "name": "momoko-mko-keyboard",
+   "description": "A 3-key keyboard with only M, K, O — just enough to type \"momoko\". Staircase PCB fragment cut from a standard keyboard layout, XIAO RP2040, KiCad.",
+   "url": "https://github.com/airpocket-soundman/momoko-mko-keyboard",
+   "homepage": "",
+   "pages": "",
+   "protopedia": [],
+   "language": "Python",
+   "topics": [],
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushed": "2026-12-14T03:55:28Z",
+   "created": "2026-12-14T00:10:30Z"
+  },
+  {
    "name": "moon_donuts",
    "description": "月齢ドーナツ",
    "url": "https://github.com/airpocket-soundman/moon_donuts",
@@ -1795,6 +1810,21 @@
    "archived": false,
    "pushed": "2026-11-05T08:06:52Z",
    "created": "2026-10-22T23:39:09Z"
+  },
+  {
+   "name": "tab5-minicar-race",
+   "description": "Two M5Stack Tab5 minicar race: flat Tab5 scrolls the road under a real minicar, upright Tab5 shows the forward view. Web prototype + Tab5 firmware.",
+   "url": "https://github.com/airpocket-soundman/tab5-minicar-race",
+   "homepage": "",
+   "pages": "",
+   "protopedia": [],
+   "language": "C",
+   "topics": [],
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushed": "2026-12-14T08:19:33Z",
+   "created": "2026-12-14T00:10:33Z"
   },
   {
    "name": "tab5-tang-primer20k-carrier",
