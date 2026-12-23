@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:02:41.664Z",
+ "generatedAt": "2026-12-23T21:02:56.489Z",
  "repos": [
   {
    "name": "100yearCamera",
@@ -319,7 +319,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-22T12:45:31Z",
+   "pushed": "2026-12-23T14:37:24Z",
    "created": "2026-09-15T09:52:26Z"
   },
   {
@@ -465,7 +465,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-22T12:19:40Z",
+   "pushed": "2026-12-23T02:11:46Z",
    "created": "2026-12-22T00:55:53Z"
   },
   {
@@ -760,21 +760,6 @@
    "archived": false,
    "pushed": "2023-01-17T11:13:53Z",
    "created": "2022-12-28T01:56:22Z"
-  },
-  {
-   "name": "IPB2000_2_3data_indicator",
-   "description": "IPB2000-2用3データのインジケータ",
-   "url": "https://github.com/airpocket-soundman/IPB2000_2_3data_indicator",
-   "homepage": "",
-   "pages": "",
-   "protopedia": [],
-   "language": "C++",
-   "topics": [],
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushed": "2025-11-24T05:59:01Z",
-   "created": "2025-11-21T02:16:49Z"
   },
   {
    "name": "IPNE-SoundeCamera-input-node",
@@ -1247,7 +1232,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-14T03:55:28Z",
+   "pushed": "2026-12-23T06:41:27Z",
    "created": "2026-12-14T00:10:30Z"
   },
   {
@@ -1336,21 +1321,6 @@
    "archived": false,
    "pushed": "2026-09-04T07:17:34Z",
    "created": "2026-08-05T07:56:55Z"
-  },
-  {
-   "name": "okayama_power_demand_logging",
-   "description": "岡山工場電力監視システムセットアップ内容記録",
-   "url": "https://github.com/airpocket-soundman/okayama_power_demand_logging",
-   "homepage": "",
-   "pages": "",
-   "protopedia": [],
-   "language": "",
-   "topics": [],
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushed": "2024-04-24T06:29:41Z",
-   "created": "2024-03-26T01:38:26Z"
   },
   {
    "name": "OpenDrop",
