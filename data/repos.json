@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:02:43.645Z",
+ "generatedAt": "2026-12-28T21:02:53.379Z",
  "repos": [
   {
    "name": "100yearCamera",
@@ -319,8 +319,23 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-27T19:12:08Z",
+   "pushed": "2026-12-28T19:38:32Z",
    "created": "2026-09-15T09:52:26Z"
+  },
+  {
+   "name": "cipherflute-hand-calculator",
+   "description": "CipherFlute の数字の聞き違いを確かめる、3Dプリントの手回し計算機",
+   "url": "https://github.com/airpocket-soundman/cipherflute-hand-calculator",
+   "homepage": "",
+   "pages": "",
+   "protopedia": [],
+   "language": "Python",
+   "topics": [],
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushed": "2026-12-28T08:38:16Z",
+   "created": "2026-12-28T03:17:08Z"
   },
   {
    "name": "ColorMaker2",
@@ -1758,12 +1773,12 @@
    "homepage": "https://airpocket-soundman.github.io/tab5-fpga-carrier-spark/",
    "pages": "https://airpocket-soundman.github.io/tab5-fpga-carrier-spark/",
    "protopedia": [],
-   "language": "JavaScript",
+   "language": "C++",
    "topics": [],
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-24T22:48:14Z",
+   "pushed": "2026-12-28T03:27:28Z",
    "created": "2026-10-26T02:57:37Z"
   },
   {
