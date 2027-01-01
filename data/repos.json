@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:03:00.723Z",
+ "generatedAt": "2027-01-01T21:02:28.928Z",
  "repos": [
   {
    "name": "100yearCamera",
@@ -319,7 +319,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-31T20:15:01Z",
+   "pushed": "2027-01-01T19:07:04Z",
    "created": "2026-09-15T09:52:26Z"
   },
   {
@@ -1778,13 +1778,19 @@
    "url": "https://github.com/airpocket-soundman/tab5-fpga-carrier-spark",
    "homepage": "https://airpocket-soundman.github.io/tab5-fpga-carrier-spark/",
    "pages": "https://airpocket-soundman.github.io/tab5-fpga-carrier-spark/",
-   "protopedia": [],
+   "protopedia": [
+    {
+     "id": 11435,
+     "title": "Tab5 FPGA GPU",
+     "url": "https://protopedia.net/prototype/11435"
+    }
+   ],
    "language": "C++",
    "topics": [],
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed": "2026-12-31T00:51:29Z",
+   "pushed": "2027-01-01T15:19:36Z",
    "created": "2026-10-26T02:57:37Z"
   },
   {
